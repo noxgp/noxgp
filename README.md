@@ -1,129 +1,215 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:22c55e&height=220&section=header&text=NOX&fontSize=85&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Porting%20%7C%20Homebrew%20Development&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:22c55e&height=180&section=header&text=NOX&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=GAME%20PORTING%20%2F%20HOMEBREW&descAlignY=62&descSize=13" width="100%" alt="NOX" />
 
-<a href="https://github.com/noxgp">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=550&lines=PS+Vita+Homebrew+Developer;Game+Porting+%26+Optimization;Bringing+FNaF+to+PS+Vita;Keeping+Handheld+Gaming+Alive" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1600&color=22C55E&center=true&vCenter=true&width=460&lines=PS+Vita+Homebrew+Developer;Native+Game+Porting;Keeping+Handheld+Gaming+Alive" alt="Typing SVG" />
+
+<p align="center">
+  <a href="https://www.youtube.com/@noxGP"><img src="https://img.shields.io/badge/YouTube-16a34a?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://github.com/noxgp?tab=repositories"><img src="https://img.shields.io/badge/Repositories-21262d?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/noxgp?tab=followers"><img src="https://img.shields.io/github/followers/noxgp?style=for-the-badge&color=22c55e&labelColor=21262d&logo=github" /></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=noxgp&label=PROFILE+VIEWS&color=16a34a&style=flat-square" />
+
+</div>
+
+---
+
+<h2 align="center">🎯 FNaF Porting Roadmap</h2>
+
+<p align="center">
+Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita</b> — one game at a time.
+</p>
+
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <h3>02 / 08</h3>
+      <img src="https://img.shields.io/badge/RELEASED-16a34a?style=flat-square" />
+    </td>
+    <td align="center" width="160">
+      <h3>02</h3>
+      <img src="https://img.shields.io/badge/IN_DEVELOPMENT-166534?style=flat-square" />
+    </td>
+    <td align="center" width="160">
+      <h3>04</h3>
+      <img src="https://img.shields.io/badge/PLANNED-374151?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 <br>
 
-<a href="https://www.youtube.com/@noxGP">
-  <img src="https://img.shields.io/badge/YouTube-16a34a?style=for-the-badge&logo=youtube&logoColor=white" />
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center" width="350">Game</th>
+      <th align="center" width="80">Year</th>
+      <th align="center" width="180">Progress</th>
+      <th align="center" width="160">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/noxgp/fnaf1-ps-vita"><b>Five Nights at Freddy's</b></a></td>
+      <td align="center">2014</td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/100?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="100%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/noxgp/fnaf2_ps_vita"><b>Five Nights at Freddy's 2</b></a></td>
+      <td align="center">2014</td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/100?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="100%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center"><b>Five Nights at Freddy's 3</b></td>
+      <td align="center">2015</td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/90?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="90%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center"><b>Five Nights at Freddy's 4</b></td>
+      <td align="center">2015</td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/50?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="50%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center">FNaF World</td>
+      <td align="center">2016</td>
+      <td align="center">—</td>
+      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center">FNaF: Sister Location</td>
+      <td align="center">2016</td>
+      <td align="center">—</td>
+      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center">Freddy Fazbear's Pizzeria Simulator</td>
+      <td align="center">2017</td>
+      <td align="center">—</td>
+      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center">Ultimate Custom Night</td>
+      <td align="center">2018</td>
+      <td align="center">—</td>
+      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
+    </tr>
+  </tbody>
+</table>
+
+<sub>Games are listed in original release order. Development progress may change over time. No fixed release dates.</sub>
+
+</div>
+
+---
+
+<h2 align="center">🕹️ Featured Projects</h2>
+
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center" width="400">
+      <h3>Five Nights at Freddy's</h3>
+    </td>
+    <td align="center" width="400">
+      <h3>Five Nights at Freddy's 2</h3>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/PS_VITA-14532d?style=for-the-badge&logo=playstation&logoColor=white" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/PS_VITA-14532d?style=for-the-badge&logo=playstation&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <p>
+        Unofficial native PS Vita port featuring a custom C runtime,
+        hardware-accelerated rendering and a dedicated audio mixer.
+      </p>
+    </td>
+    <td align="center" valign="middle">
+      <p>
+        Unofficial native PS Vita port featuring a custom Clickteam Fusion runtime,
+        GPU rendering, touch and physical controls.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/github/stars/noxgp/fnaf1-ps-vita?style=flat-square&color=22c55e&labelColor=21262d" />
+      <img src="https://img.shields.io/github/downloads/noxgp/fnaf1-ps-vita/total?style=flat-square&color=22c55e&labelColor=21262d" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/github/stars/noxgp/fnaf2_ps_vita?style=flat-square&color=22c55e&labelColor=21262d" />
+      <img src="https://img.shields.io/github/downloads/noxgp/fnaf2_ps_vita/total?style=flat-square&color=22c55e&labelColor=21262d" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/noxgp/fnaf1-ps-vita"><img src="https://img.shields.io/badge/SOURCE-21262d?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://github.com/noxgp/fnaf1-ps-vita/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-16a34a?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/noxgp/fnaf2_ps_vita"><img src="https://img.shields.io/badge/SOURCE-21262d?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://github.com/noxgp/fnaf2_ps_vita/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-16a34a?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
+
+<a href="https://github.com/noxgp?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-21262d?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<a href="https://github.com/noxgp">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=noxgp&show_icons=true&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&ring_color=22c55e&rank_icon=github&card_width=350" alt="GitHub Statistics" />
 </a>
 <a href="https://github.com/noxgp?tab=repositories">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/noxgp?tab=followers">
-  <img src="https://img.shields.io/github/followers/noxgp?style=for-the-badge&color=22c55e&labelColor=161b22&logo=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noxgp&layout=compact&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9&card_width=350" alt="Most Used Languages" />
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=noxgp&label=PROFILE+VIEWS&color=22c55e&style=flat-square" />
+<img width="75%" src="https://streak-stats.demolab.com?user=noxgp&theme=dark&hide_border=false&border=30363D&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&sideLabels=22C55E" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 🎯 FNaF PS Vita Porting Roadmap
-
-> **The Mission:** Bring the entire Five Nights at Freddy's franchise to the PlayStation Vita, one game at a time.
+<h2 align="center">📺 YouTube</h2>
 
 <div align="center">
 
-![Completed](https://img.shields.io/badge/COMPLETED-2%2F8-22c55e?style=for-the-badge)
-![Development](https://img.shields.io/badge/IN_DEVELOPMENT-2-16a34a?style=for-the-badge)
-![Upcoming](https://img.shields.io/badge/COMING_SOON-4-374151?style=for-the-badge)
-
-</div>
-
-| Game | Year | Progress | Status |
-| :--- | :---: | :--- | :--- |
-| Five Nights at Freddy's | 2014 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 **100%** | ✅ Released |
-| Five Nights at Freddy's 2 | 2014 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 **100%** | ✅ Released |
-| Five Nights at Freddy's 3 | 2015 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛ **90%** | 🛠️ In Development |
-| Five Nights at Freddy's 4 | 2015 | 🟩🟩🟩🟩🟩⬛⬛⬛⬛⬛ **50%** | 🛠️ In Development |
-| FNaF World | 2016 | ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ | 🔜 Coming Soon |
-| FNaF: Sister Location | 2016 | ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ | 🔜 Coming Soon |
-| Freddy Fazbear's Pizzeria Simulator | 2017 | ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ | 🔜 Coming Soon |
-| Ultimate Custom Night | 2018 | ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ | 🔜 Coming Soon |
-
-<sub>Games are listed in their original release order. Development progress is subject to change. No fixed release dates.</sub>
-
----
-
-## 🕹️ Featured Projects
-
-### 🐻 Five Nights at Freddy's — PS Vita
-
-An unofficial native port of Five Nights at Freddy's
-for the PlayStation Vita.
-
-Built with a custom C runtime, hardware-accelerated
-rendering and a dedicated audio mixer.
-
-![Status](https://img.shields.io/badge/STATUS-RELEASED-22c55e?style=flat-square)
-![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=flat-square&logo=c)
-![Platform](https://img.shields.io/badge/Platform-PS_Vita-14532d?style=flat-square&logo=playstation&logoColor=white)
-![Stars](https://img.shields.io/github/stars/noxgp/fnaf1-ps-vita?style=flat-square&color=22c55e)
-![Downloads](https://img.shields.io/github/downloads/noxgp/fnaf1-ps-vita/total?style=flat-square&color=22c55e)
-
-<a href="https://github.com/noxgp/fnaf1-ps-vita">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/noxgp/fnaf1-ps-vita/releases/latest">
-  <img src="https://img.shields.io/badge/Download-16a34a?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
----
-
-### 🦊 Five Nights at Freddy's 2 — PS Vita
-
-An unofficial native port of Five Nights at Freddy's 2,
-powered by a custom Clickteam Fusion runtime written in C.
-
-Featuring GPU rendering, touchscreen support,
-physical controls and a custom audio system.
-
-![Status](https://img.shields.io/badge/STATUS-RELEASED-22c55e?style=flat-square)
-![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=flat-square&logo=c)
-![Platform](https://img.shields.io/badge/Platform-PS_Vita-14532d?style=flat-square&logo=playstation&logoColor=white)
-![Stars](https://img.shields.io/github/stars/noxgp/fnaf2_ps_vita?style=flat-square&color=22c55e)
-![Downloads](https://img.shields.io/github/downloads/noxgp/fnaf2_ps_vita/total?style=flat-square&color=22c55e)
-
-<a href="https://github.com/noxgp/fnaf2_ps_vita">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/noxgp/fnaf2_ps_vita/releases/latest">
-  <img src="https://img.shields.io/badge/Download-16a34a?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=noxgp&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&ring_color=22c55e&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noxgp&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9" />
-
-<br><br>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=noxgp&theme=dark&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&sideLabels=22C55E" />
-
-</div>
-
----
-
-## 📺 YouTube
-
-Gameplay showcases, development updates,
-game port previews and PS Vita homebrew content.
-
-<div align="center">
+<p>Gameplay showcases • Development updates • Homebrew content</p>
 
 <a href="https://www.youtube.com/@noxGP">
   <img src="https://img.shields.io/badge/SUBSCRIBE_TO_NOXGP-16a34a?style=for-the-badge&logo=youtube&logoColor=white" />
@@ -135,12 +221,14 @@ game port previews and PS Vita homebrew content.
 
 <div align="center">
 
+<h3>KEEP THE VITA ALIVE.</h3>
+
+<sub>Developed by <b>NOX</b> 💚</sub>
+
+<br><br>
+
 <sub>All game ports are unofficial fan projects and are not affiliated with the original developers.</sub>
 
-### KEEP THE VITA ALIVE.
-
-**Made with 💚 by NOX**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:22c55e&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:22c55e&height=90&section=footer" width="100%" />
 
 </div>
