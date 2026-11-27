@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:22c55e&height=180&section=header&text=NOX&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=GAME%20PORTING%20%2F%20HOMEBREW&descAlignY=62&descSize=13" width="100%" alt="NOX" />
@@ -9,6 +8,7 @@
   <a href="https://www.youtube.com/@noxGP"><img src="https://img.shields.io/badge/YouTube-16a34a?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://github.com/noxgp?tab=repositories"><img src="https://img.shields.io/badge/Repositories-21262d?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/noxgp?tab=followers"><img src="https://img.shields.io/github/followers/noxgp?style=for-the-badge&color=22c55e&labelColor=21262d&logo=github" /></a>
+  <a href="https://github.com/sponsors/noxgp"><img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=noxgp&label=PROFILE+VIEWS&color=16a34a&style=flat-square" />
@@ -214,7 +214,27 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
 <a href="https://www.youtube.com/@noxGP">
   <img src="https://img.shields.io/badge/SUBSCRIBE_TO_NOXGP-16a34a?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
-[![Sponsor](https://img.shields.io/badge/Sponsor-noxgp-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/noxgp)
+</div>
+
+---
+
+<h2 align="center">💖 Support My Work</h2>
+
+<div align="center">
+
+<p>
+All my ports are and will always stay <b>free</b>.<br>
+If you enjoy them, sponsoring helps me spend more time on new ports, fixes and updates.
+</p>
+
+<a href="https://github.com/sponsors/noxgp">
+  <img src="https://img.shields.io/badge/SPONSOR_ON_GITHUB-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" />
+</a>
+
+<br><br>
+
+<sub>Even $1 a month means a lot. Thank you! 💚</sub>
+
 </div>
 
 ---
