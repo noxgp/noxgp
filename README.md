@@ -214,7 +214,7 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
 <a href="https://www.youtube.com/@noxGP">
   <img src="https://img.shields.io/badge/SUBSCRIBE_TO_NOXGP-16a34a?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
-
+[![Sponsor](https://img.shields.io/badge/Sponsor-noxgp-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/noxgp)
 </div>
 
 ---
