@@ -17,7 +17,7 @@
 
 ---
 
-<h2 align="center">🎯 FNaF Porting Roadmap</h2>
+<h2 align="center">🎯 FNAF Porting Roadmap</h2>
 
 <p align="center">
 Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita</b> — one game at a time.
