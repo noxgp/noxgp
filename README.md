@@ -28,15 +28,15 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
 <table align="center">
   <tr>
     <td align="center" width="160">
-      <h3>02 / 08</h3>
+      <h3>03 / 08</h3>
       <img src="https://img.shields.io/badge/RELEASED-16a34a?style=flat-square" />
     </td>
     <td align="center" width="160">
-      <h3>02</h3>
+      <h3>05</h3>
       <img src="https://img.shields.io/badge/IN_DEVELOPMENT-166534?style=flat-square" />
     </td>
     <td align="center" width="160">
-      <h3>04</h3>
+      <h3>00</h3>
       <img src="https://img.shields.io/badge/PLANNED-374151?style=flat-square" />
     </td>
   </tr>
@@ -67,40 +67,40 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
       <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
     </tr>
     <tr>
-      <td align="center"><b>Five Nights at Freddy's 3</b></td>
+      <td align="center"><a href="https://github.com/noxgp/fnaf3_ps_vita"><b>Five Nights at Freddy's 3</b></a></td>
       <td align="center">2015</td>
-      <td align="center"><img width="120" src="https://geps.dev/progress/90?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="90%" /></td>
-      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/100?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="100%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
     </tr>
     <tr>
       <td align="center"><b>Five Nights at Freddy's 4</b></td>
       <td align="center">2015</td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/10?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="10%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center"><b>FNaF World</b></td>
+      <td align="center">2016</td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/90?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="90%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td align="center"><b>FNaF: Sister Location</b></td>
+      <td align="center">2016</td>
       <td align="center"><img width="120" src="https://geps.dev/progress/50?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="50%" /></td>
       <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
     </tr>
     <tr>
-      <td align="center">FNaF World</td>
-      <td align="center">2016</td>
-      <td align="center">—</td>
-      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td align="center">FNaF: Sister Location</td>
-      <td align="center">2016</td>
-      <td align="center">—</td>
-      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td align="center">Freddy Fazbear's Pizzeria Simulator</td>
+      <td align="center"><b>Freddy Fazbear's Pizzeria Simulator</b></td>
       <td align="center">2017</td>
-      <td align="center">—</td>
-      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/20?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="20%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
     </tr>
     <tr>
-      <td align="center">Ultimate Custom Night</td>
+      <td align="center"><b>Ultimate Custom Night</b></td>
       <td align="center">2018</td>
-      <td align="center">—</td>
-      <td align="center"><img src="https://img.shields.io/badge/Coming_Soon-374151?style=flat-square" /></td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/50?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="50%" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
     </tr>
   </tbody>
 </table>
@@ -117,14 +117,20 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
 
 <table align="center">
   <tr>
-    <td align="center" width="400">
+    <td align="center" width="33%">
       <h3>Five Nights at Freddy's</h3>
     </td>
-    <td align="center" width="400">
+    <td align="center" width="33%">
       <h3>Five Nights at Freddy's 2</h3>
     </td>
+    <td align="center" width="33%">
+      <h3>Five Nights at Freddy's 3</h3>
+    </td>
   </tr>
   <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/PS_VITA-14532d?style=for-the-badge&logo=playstation&logoColor=white" />
+    </td>
     <td align="center">
       <img src="https://img.shields.io/badge/PS_VITA-14532d?style=for-the-badge&logo=playstation&logoColor=white" />
     </td>
@@ -135,14 +141,17 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
   <tr>
     <td align="center" valign="middle">
       <p>
-        Unofficial native PS Vita port featuring a custom C runtime,
-        hardware-accelerated rendering and a dedicated audio mixer.
+        Unofficial native PS Vita port featuring a custom C runtime, hardware-accelerated rendering and a dedicated audio mixer.
       </p>
     </td>
     <td align="center" valign="middle">
       <p>
-        Unofficial native PS Vita port featuring a custom Clickteam Fusion runtime,
-        GPU rendering, touch and physical controls.
+        Unofficial native PS Vita port featuring a custom Clickteam Fusion runtime, GPU rendering, touch and physical controls.
+      </p>
+    </td>
+    <td align="center" valign="middle">
+      <p>
+        Unofficial native PS Vita port featuring a custom C++ Clickteam Fusion runtime, pause menu, subtitles and full button controls.
       </p>
     </td>
   </tr>
@@ -154,6 +163,10 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
     <td align="center">
       <img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" />
       <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" />
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -165,6 +178,10 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
       <img src="https://img.shields.io/github/stars/noxgp/fnaf2_ps_vita?style=flat-square&color=22c55e&labelColor=21262d" />
       <img src="https://img.shields.io/github/downloads/noxgp/fnaf2_ps_vita/total?style=flat-square&color=22c55e&labelColor=21262d" />
     </td>
+    <td align="center">
+      <img src="https://img.shields.io/github/stars/noxgp/fnaf3_ps_vita?style=flat-square&color=22c55e&labelColor=21262d" />
+      <img src="https://img.shields.io/github/downloads/noxgp/fnaf3_ps_vita/total?style=flat-square&color=22c55e&labelColor=21262d" />
+    </td>
   </tr>
   <tr>
     <td align="center">
@@ -174,6 +191,10 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
     <td align="center">
       <a href="https://github.com/noxgp/fnaf2_ps_vita"><img src="https://img.shields.io/badge/SOURCE-21262d?style=for-the-badge&logo=github&logoColor=white" /></a>
       <a href="https://github.com/noxgp/fnaf2_ps_vita/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-16a34a?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/noxgp/fnaf3_ps_vita"><img src="https://img.shields.io/badge/SOURCE-21262d?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://github.com/noxgp/fnaf3_ps_vita/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-16a34a?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
   </tr>
 </table>
