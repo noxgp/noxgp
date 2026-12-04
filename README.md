@@ -20,7 +20,7 @@
 <h2 align="center">🎯 FNAF Porting Roadmap</h2>
 
 <p align="center">
-Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita</b> — one game at a time.
+Bringing the <b>【entity-Five Nights at Freddy's¦canonical_name=Five Nights at Freddy's】</b> franchise to the <b>PlayStation Vita</b> — one game at a time.
 </p>
 
 <div align="center">
@@ -61,21 +61,21 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
       <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/noxgp/fnaf2_ps_vita"><b>Five Nights at Freddy's 2</b></a></td>
+      <td align="center"><a href="https://github.com/noxgp/fnaf2_ps_vita"><b>【entity-Five Nights at Freddy's 2¦canonical_name=Five Nights at Freddy's】</b></a></td>
       <td align="center">2014</td>
       <td align="center"><img width="120" src="https://geps.dev/progress/100?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="100%" /></td>
       <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/noxgp/fnaf3_ps_vita"><b>Five Nights at Freddy's 3</b></a></td>
+      <td align="center"><a href="https://github.com/noxgp/fnaf3_ps_vita"><b>【entity-Five Nights at Freddy's 3¦canonical_name=Five Nights at Freddy's】</b></a></td>
       <td align="center">2015</td>
       <td align="center"><img width="120" src="https://geps.dev/progress/100?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="100%" /></td>
       <td align="center"><img src="https://img.shields.io/badge/Released-16a34a?style=flat-square" /></td>
     </tr>
     <tr>
-      <td align="center"><b>Five Nights at Freddy's 4</b></td>
+      <td align="center"><b>【entity-Five Nights at Freddy's¦canonical_name=Five Nights at Freddy's】 4</b></td>
       <td align="center">2015</td>
-      <td align="center"><img width="120" src="https://geps.dev/progress/10?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="10%" /></td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/40?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="40%" /></td>
       <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
     </tr>
     <tr>
@@ -87,7 +87,7 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
     <tr>
       <td align="center"><b>FNaF: Sister Location</b></td>
       <td align="center">2016</td>
-      <td align="center"><img width="120" src="https://geps.dev/progress/50?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="50%" /></td>
+      <td align="center"><img width="120" src="https://geps.dev/progress/60?dangerColor=22c55e&warningColor=22c55e&successColor=22c55e" alt="60%" /></td>
       <td align="center"><img src="https://img.shields.io/badge/In_Development-166534?style=flat-square" /></td>
     </tr>
     <tr>
@@ -111,7 +111,7 @@ Bringing the <b>Five Nights at Freddy's</b> franchise to the <b>PlayStation Vita
 
 ---
 
-<h2 align="center">🕹️ Featured Projects</h2>
+<h2 align="center">🕹 Featured Projects</h2>
 
 <div align="center">
 
